@@ -3,5 +3,7 @@
   "stations": [
     "Station_North",
     "Station_South"
-  ]
+  ],
+  "hours": 24,
+  "min_elevation": 45.0
 }
